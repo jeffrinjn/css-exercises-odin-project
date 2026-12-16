@@ -1,1 +1,16 @@
-/* Add CSS Styling */
+.classthaan , .veraclass{
+    background-color: pink;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#idthaan{
+    color:blue;
+    font-size:36px;
+}
+#veraid{
+    background-color: greenyellow;
+    font-weight: bold;
+    font-size: 24px;
+}
+.veraclass{
+    font-size: 24px;
+}
