@@ -4,17 +4,31 @@ body {
 }
 
 .card {
-  width: 400px;
+  width: 500px;
   background: white;
   margin: 16px auto;
+  padding: 5px;
 }
 
 .title,
 .content,
 .button-container {
+  margin:10px 5px;
+  padding: 20px;
   background: dodgerblue;
+  font-size: 16px;
 }
 
+.title{
+  margin-top: 15px;
+}
 button {
   background: white;
+  display: block;
+  margin: 0 auto;
+  padding : 8px 24px;
+}
+
+.button-container{
+  text-align: center;
 }
